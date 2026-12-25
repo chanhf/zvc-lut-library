@@ -1,5 +1,6 @@
 # 在线滤镜库模板（library-template）
 
+仅开发测试用，滤镜原作者harrisonzhenghanyu-web
 把本目录原样上传到 GitHub 仓库根目录，或 Cloudflare Pages 项目根目录，App 的「在线滤镜库」就能读取。
 
 ## 最快用法：GitHub 仓库
